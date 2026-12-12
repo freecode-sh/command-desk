@@ -1,0 +1,30 @@
+{
+  "template": {
+    "slug": "command-desk",
+    "title": "Command Desk",
+    "description": "Make a personal command center with an animated voice display, quick notes and a focus timer.",
+    "tags": [
+      "Productivity",
+      "Voice",
+      "Tools"
+    ],
+    "cover": {
+      "path": "docs/art/cover.webp",
+      "caption": "Command Desk cover"
+    },
+    "screenshots": [
+      {
+        "path": "docs/art/desktop.webp",
+        "caption": "Command Desk on desktop"
+      },
+      {
+        "path": "docs/art/mobile.webp",
+        "caption": "Command Desk on mobile"
+      }
+    ],
+    "kind": "Voice command center"
+  },
+  "workspace": {
+    "runtime": "worker"
+  }
+}

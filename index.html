@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Command Desk · Nova</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <strong
+      ><svg width="30" height="30" viewBox="0 0 30 30" fill="currentColor">
+        <path d="M0 15 8 4h5L5 15l8 11H8zm10 0L18 4h5l-8 11 8 11h-5zm10 0 6-8 3 4-3 4 3 4-3 4z" />
+      </svg>
+      Command Desk</strong
+    >
+    <span id="clock"></span><button id="help">Commands &nbsp; ?</button>
+  </header>
+  <main>
+    <section class="stage">
+      <div class="status">● &nbsp; <span id="status">Ready for input</span></div>
+      <canvas aria-hidden="true" width="1100" height="510"></canvas>
+      <h1>Nova</h1>
+      <p id="response" role="status">What do you want to do?</p>
+    </section>
+    <form>
+      <span>›</span>
+      <input
+        aria-label="Command"
+        maxlength="180"
+        placeholder="Try “timer 25 minutes”"
+        required
+        autocomplete="off"
+      />
+      <button type="button" id="mic" aria-label="Start voice input" title="Start voice input">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+        >
+          <rect x="9" y="3" rx="3" width="6" height="12" />
+          <path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8" />
+        </svg>
+      </button>
+      <button class="primary" aria-label="Run command">↑</button>
+    </form>
+    <div class="panels">
+      <section>
+        <h2>Focus timer</h2>
+        <div class="timer">
+          <output>25:00</output><button id="start">Start</button><button id="reset">Reset</button>
+        </div>
+      </section>
+      <section>
+        <h2>Quick notes</h2>
+        <ul></ul>
+        <button id="add">+ Add note</button>
+      </section>
+    </div>
+  </main>
+  <dialog>
+    <button id="close" aria-label="Close">×</button>
+    <h2>Try a command</h2>
+    <p>Select an example, then edit it or press Enter.</p>
+    <div id="examples"></div>
+    <p>
+      Typed commands run in this tab. Voice input depends on browser support and may send audio to
+      your browser’s speech service.
+    </p>
+  </dialog>
+  <script src="orb.js"></script>
+  <script src="app.js"></script>
+</html>
