@@ -5,8 +5,8 @@
     "description": "Make a personal command center with an animated voice display, quick notes and a focus timer.",
     "tags": [
       "Productivity",
-      "Voice",
-      "Tools"
+      "Apps",
+      "Voice"
     ],
     "cover": {
       "path": "docs/art/cover.webp",
@@ -15,14 +15,31 @@
     "screenshots": [
       {
         "path": "docs/art/desktop.webp",
-        "caption": "Command Desk on desktop"
+        "caption": "Command Desk on desktop",
+        "dimensions": {
+          "width": 1280,
+          "height": 850
+        }
       },
       {
         "path": "docs/art/mobile.webp",
-        "caption": "Command Desk on mobile"
+        "caption": "Command Desk on mobile",
+        "dimensions": {
+          "width": 390,
+          "height": 844
+        }
       }
     ],
-    "kind": "Voice command center"
+    "kind": "Voice assistant dashboard",
+    "overview": {
+      "about": "Customize a personal command center with an animated orb, notes and a focus timer. Type a command or use speech recognition in a supported browser. Add your own commands in app.js or change the animation in orb.js."
+    },
+    "faq": [
+      {
+        "question": "Does the assistant need an AI API key?",
+        "answer": "No. It uses predefined commands. Typed commands work offline. Your browser may send microphone audio to its speech recognition provider."
+      }
+    ]
   },
   "workspace": {
     "runtime": "worker"
